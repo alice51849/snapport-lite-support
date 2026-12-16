@@ -1,22 +1,11 @@
-# Snapport Lite: ID Photo Sizes support
+# Snapport Lite: Photo Resizer
 
-> Official support, help and privacy pages for Snapport Lite: ID Photo Sizes, an iOS app by Lumi Studio.
+> Snapport Lite crops your own portrait photos to the exact size you pick and lays out copies for printing at home.
 
-- App Store: https://apps.apple.com/app/id6792856304
-- Platform: iOS
-- App Store category: Photo & Video
-- Developer: Lumi Studio
+- Sizes: 12 ready-made sizes from 2 × 2 in and 35 × 45 mm to 50 × 70 mm, or any custom size in mm, inches or pixels.
+- Face guides: on-device face detection with head-top, eye-line and chin guides.
+- Print: several copies on one 4×6 in, A4 or Letter sheet, with cut guides. Export JPEG, PNG or PDF.
+- Privacy: no account, no ads, no tracking; photos never leave the device.
 
-## Pages
-
-- [Home](https://open.cait518.cc/snapport-lite-support/)
-- [Help, FAQ and troubleshooting](https://open.cait518.cc/snapport-lite-support/help.html)
-- [Support and contact](https://open.cait518.cc/snapport-lite-support/support.html)
-- [Privacy policy](https://open.cait518.cc/snapport-lite-support/privacy.html)
-
-<!-- sqe-blitz:start -->
-- [Foto 3x4 no iPhone: perguntas antes de baixar (Português)](https://open.cait518.cc/snapport-lite-support/foto-3x4-app-perguntas.pt-BR.html)
-- [What is Snapport Lite? Passport and ID photo maker: who it is for, pricing, differences (English)](https://open.cait518.cc/snapport-lite-support/what-is-snapportlite.html)
-<!-- sqe-blitz:end -->
-
-<!-- ls-llms: managed by support_network/gen_support_crosspromo.py -->
+App Store: https://apps.apple.com/app/id6792856304
+Support: hourstag.app@gmail.com

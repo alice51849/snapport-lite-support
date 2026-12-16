@@ -1,6 +1,6 @@
 {
-  "name": "Snapport Lite: ID Photo Sizes",
-  "short_name": "Snapport Lite: ID Photo Sizes",
+  "name": "Snapport Lite: Photo Resizer",
+  "short_name": "Snapport Lite",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
